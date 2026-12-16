@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>经济学论文写作技能指南</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#20333b;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1120px;margin:auto;padding:24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,44px);line-height:1.3}h2{font-size:23px}h3{font-size:18px}.hero{background:#193f43;color:white;border-radius:20px;padding:30px}.hero p{color:#d6e9e5;margin-top:10px}.eyebrow{font-size:13px;color:#b2dfd3;letter-spacing:.12em}.panel,.card{background:white;border:1px solid #d6dfdc;border-radius:15px;padding:18px}section{margin-top:22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.flow,.bar{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px;align-items:center}button,input,textarea,select{font:inherit}button{border:1px solid #c4d2ce;background:white;border-radius:9px;padding:8px 12px;cursor:pointer;color:#23433f}button.active,.primary{background:#116b63;color:white;border-color:#116b63}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #51a69b;outline-offset:2px}input,textarea{width:100%;border:1px solid #bccbc8;border-radius:8px;padding:9px;background:white;color:#20333b}label{font-size:14px;font-weight:600;display:grid;gap:4px}.muted{font-size:14px;color:#526873}.tag{display:inline-block;background:#e2f0eb;color:#175e55;border-radius:16px;font-size:12px;padding:3px 9px}.warn{background:#fff3e2;border:1px solid #ead5af;color:#65471f;padding:11px 13px;border-radius:10px;margin-top:10px;font-size:14px}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6f4;border-radius:9px;padding:12px;margin:10px 0;font-size:15px}.card p{margin-top:5px}.bar input{flex:1;min-width:170px}.checks label{display:flex;align-items:flex-start;gap:8px;font-weight:400;margin:5px 0}.checks input{width:auto;margin-top:5px}.toast{position:fixed;right:18px;bottom:18px;background:#193f43;color:white;padding:9px 16px;border-radius:9px;display:none}.source{overflow-wrap:anywhere;font-size:14px;color:#526873}a{color:#116b63}.pill{font-size:13px;color:#d6e9e5;border:1px solid #70938e;padding:3px 10px;border-radius:20px;display:inline-block;margin-top:12px}.count{margin-left:auto;font-size:14px;color:#526873}
+@media(max-width:720px){main{padding:12px}.grid{grid-template-columns:1fr}.hero{padding:20px}.panel,.card{padding:14px}}
+@media print{body{background:white}main{max-width:none;padding:0}.hero{background:white;color:#222;padding:0}.hero p,.eyebrow{color:#333}.bar,.flow,button,.toast{display:none}.card{break-inside:avoid}.grid{display:block}.card{margin:8px 0}}
+</style></head><body><main>
+<header class="hero"><div class="eyebrow">论文工作台</div><h1>经济学论文写作技能指南</h1><p>围绕研究定位、实证分析、论文起草与返修选择场景，填入材料后复制提示词。</p><span class="pill">econ-write · 16 个场景</span></header>
+<section class="panel"><h2>技能能力与边界</h2><div class="grid">
+<div><h3>主要优点</h3><p>围绕经济学读者组织贡献、结果与文献。涵盖实证识别、理论模型、图表、审稿回复和 LaTeX 工作。</p></div>
+<div><h3>使用时的局限</h3><p>写作公式和篇幅建议需要结合期刊及论文类型调整。识别假设、统计推断和引用支持仍须核对原始材料。技能本身不提供数据、文献或分析结果。</p></div>
+</div><div class="warn">对于市场准入放松与企业创新失败研究，尤其要核对政策实施时间、处理组定义、创新失败测量和识别假设。事件研究图中的事前系数不显著，无法单独证明平行趋势成立。</div></section>
+<section class="panel"><h2>按写作阶段选择</h2><p class="muted">点击阶段筛选下方场景，也可搜索方法名称。</p><div class="flow" id="flow"></div></section>
+<section class="panel"><h2>生成提示词</h2><div class="bar"><button data-host="Codex" class="active">Codex</button><button data-host="ChatGPT">ChatGPT</button></div><p class="muted" id="hint"></p>
+<div class="grid" style="margin-top:10px"><label>研究主题<input id="topic" value="市场准入机制放松与企业创新失败"></label><label>任务范围<input id="scope" placeholder="例如 仅起草引言第 2 至 4 段"></label><label>材料或文件路径<textarea id="material" placeholder="例如 回归表、变量定义、已核实文献的位置"></textarea></label><label>本机技能入口<input id="entry" value="D:/Desktop/大三上/大创/.agents/skills/econ-write/SKILL.md"></label></div></section>
+<section><h2>场景与提示词</h2><div class="bar"><input id="search" placeholder="搜索 例如 DiD、摘要、审稿" aria-label="搜索场景"><button id="all">全部阶段</button><span class="count" id="count"></span></div><div class="grid" id="cards"></div></section>
+<section class="panel"><h2>使用后核对</h2><div class="checks" id="checks"></div><p class="muted">可将选中的检查项附在提示词末尾，请 AI 标出具体位置和待核实事项。关键证据由作者回到原始材料确认。</p><div class="bar"><button class="primary" id="copyChecks">复制选中的检查指令</button></div></section>
+<section class="panel"><h2>配套资料</h2><p>技能入口旁有四份按需读取的资料。</p><div class="grid"><div><b>identification-strategies.md</b><p class="muted">不同识别设计的论述与局限</p></div><div><b>review-checklist.md</b><p class="muted">快速检查与多视角审阅</p></div><div><b>latex-tips.md</b><p class="muted">表格、公式、引用与排版</p></div><div><b>specialized-tasks.md</b><p class="muted">报告、综述、政策简报与审稿回复</p></div></div><p class="source" style="margin-top:12px">来源 <a href="https://github.com/hanlulong/econ-writing-skill">hanlulong/econ-writing-skill</a> · MIT 许可，详见同目录 LICENSE。</p></section>
+</main><div class="toast" id="toast" role="status"></div>
+<script>
+const groups=['全部','定位','起草','实证','修订','交付'];
+const scenarios=[
+ ['定位','明确核心贡献','围绕“{{主题}}”，根据{{材料}}用一段话说明研究问题、已有认识、本文新增证据与价值。列出尚未支持的贡献判断，避免预设创新点。'],
+ ['定位','规划论文结构','根据{{材料}}判断论文属于实证、理论或混合研究，为{{范围}}拟定章节结构。说明每节回答的问题、所需证据和衔接。'],
+ ['起草','撰写引言','依据{{材料}}为“{{主题}}”起草{{范围}}。先提出具体问题，再呈现已有结果与文献贡献。缺失结果或出处标为待补。'],
+ ['起草','组织文献综述','根据{{材料}}整理与“{{主题}}”最相关的研究，按争论和贡献组织段落。逐句标明来源，检查所称空白是否有证据。'],
+ ['起草','撰写摘要','根据{{材料}}起草摘要，覆盖问题、方法、主要发现和含义。只写材料中已核实的数字，结合目标刊物调整字数。'],
+ ['起草','撰写理论模型','依据{{材料}}组织{{范围}}，先解释经济直觉，再列明假设、命题与推导。检查比较静态和可检验预测。'],
+ ['实证','解释识别设计','依据{{材料}}说明处理、对照、估计对象和识别假设。列出主要威胁及可用检验，指出尚缺的证据。'],
+ ['实证','审查 DiD 设计','根据{{材料}}检查政策时点、处理组、对照组、预期效应与平行趋势。若分期实施，讨论估计方法和异质性，并说明检验局限。'],
+ ['实证','审查 IV 或断点设计','依据{{材料}}判断当前设计适用的识别条件。若为 IV，检查相关性与排除限制。若为断点设计，检查阈值附近可比性与操纵风险。'],
+ ['实证','解释回归结果','根据{{材料}}起草{{范围}}。核对系数单位、置信区间、样本和模型设定，解释经济量级，标出无法支持的因果判断。'],
+ ['实证','处理不显著结果','依据{{材料}}解释不显著估计。报告区间与可辨识的效应范围，说明检验力和测量限制，避免断言不存在效应。'],
+ ['实证','检查异质性与机制','依据{{材料}}检查分组依据、组间差异检验、机制证据及多重比较问题。区分观察结果和可能解释。'],
+ ['修订','模拟审稿','审阅{{材料}}中的{{范围}}，从方法、领域贡献与表达三个角度列出优先问题。每条给出位置、影响和可行修改。'],
+ ['修订','精简论文段落','修改{{材料}}中的{{范围}}，先呈现关键结论，删去空泛重复。保留概念、数值与推论强度，说明实质改动。'],
+ ['修订','回复审稿意见','根据{{材料}}整理每条意见、回应、修改位置和证据。区分已完成修改与待作者决定事项，保持回复与正文一致。'],
+ ['交付','检查图表与 LaTeX','依据{{材料}}检查表图标题、单位、样本、标准误说明、交叉引用及参考文献。列出定位明确的问题和修改建议。'],
+ ['交付','准备汇报或政策简报','根据{{材料}}为“{{主题}}”准备面向指定读者的简报。突出问题、证据与限制，区分已估计结果和政策推断。']
+];
+const checks=['对照原始数据与回归表核对数字、单位和样本','核对识别假设、标准误与因果表述','回到文献原文核对引用与具体论断','检查摘要、正文、图表和结论是否一致','按目标期刊要求核对格式与篇幅','记录未核实事项和当前稿件版本'];
+let group='全部',host='Codex';const el=id=>document.getElementById(id);
+function node(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
+function value(id,fallback){return el(id).value.trim()||fallback}
+function makePrompt(s){let p=s[2].split('{{主题}}').join(value('topic','[研究主题]')).split('{{材料}}').join(value('material','[材料或文件路径]')).split('{{范围}}').join(value('scope','[任务范围]'));const intro=host==='Codex'?'请先读取 '+value('entry','[技能入口]')+' 及任务所需参考文件。':'请使用我提供的 econ-write 技能说明和相关参考文件。若无法访问，请指出缺少的材料。';return intro+' '+p}
+let timer;function toast(t){el('toast').textContent=t;el('toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>el('toast').style.display='none',2200)}
+async function copy(t){try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(t);toast('已复制')}catch(e){const a=node('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(err){}a.remove();if(ok)toast('已复制');else{const b=node('textarea');b.value=t;el('cards').prepend(b);b.select();toast('请手动复制')}}}
+function flow(){const f=el('flow');f.replaceChildren();groups.forEach(g=>{const b=node('button',g===group?'active':'',g);b.onclick=()=>{group=g;flow();render()};f.append(b)})}
+function render(){const r=el('cards');r.replaceChildren();const q=el('search').value.toLowerCase();let n=0;scenarios.forEach(s=>{if((group!=='全部'&&s[0]!==group)||!s.join(' ').toLowerCase().includes(q))return;n++;const c=node('article','card');c.append(node('span','tag',s[0]),node('h3','',s[1]),node('div','prompt',makePrompt(s)));const b=node('button','primary','复制提示词');b.onclick=()=>copy(makePrompt(s));c.append(b);r.append(c)});el('count').textContent='显示 '+n+' / '+scenarios.length+' 个场景'}
+function refresh(){el('hint').textContent=host==='Codex'?'使用本机入口，确认当前会话可读取该目录。':'请上传 SKILL.md 和相关参考文件，或通过连接的 GitHub 提供资料。';render()}
+checks.forEach(t=>{const l=node('label');const c=node('input');c.type='checkbox';c.checked=true;l.append(c,document.createTextNode(t));el('checks').append(l)});
+el('copyChecks').onclick=()=>{const a=[...el('checks').querySelectorAll('label')].filter(l=>l.querySelector('input').checked).map(l=>l.textContent);copy('完成后请逐项检查，并报告问题位置及待核实事项。'+a.map(x=>'\n- '+x).join(''))};
+document.querySelectorAll('[data-host]').forEach(b=>b.onclick=()=>{host=b.dataset.host;document.querySelectorAll('[data-host]').forEach(x=>x.classList.toggle('active',x===b));refresh()});
+['topic','scope','material','entry','search'].forEach(id=>el(id).oninput=render);el('all').onclick=()=>{group='全部';el('search').value='';flow();render()};flow();refresh();
+</script></body></html>
