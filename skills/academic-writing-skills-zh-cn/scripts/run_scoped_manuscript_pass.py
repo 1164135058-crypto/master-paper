@@ -1419,7 +1419,7 @@ def main(argv: list[str] | None = None) -> int:
         choices=("auto", "strict_preservation", "curated_salience"),
         default=None,
     )
-    parser.add_argument("--task", default="Revise ONLY the authorized target unit using the architecture spine and two-stage evidence-salience contract.")
+    parser.add_argument("--task", default="Revise only the authorized text. Preserve claims, evidence, numbers and uncertainty. Flag unresolved conflicts.")
     parser.add_argument("--workdir", type=Path, required=True, help="Directory to store envelope, schema, and evidence_refs")
     parser.add_argument("--companion", type=Path, nargs="*", default=[], help="Optional companion CSV/TSV/SM files")
     parser.add_argument("--state", type=Path, default=None, help="Optional manuscript_state.json")

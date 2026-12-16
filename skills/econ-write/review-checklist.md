@@ -2,24 +2,26 @@
 
 A structured framework for reviewing and auditing economics papers, inspired by the multi-reviewer approach used in top journal refereeing.
 
+Use relevant criteria only. Simulate reviewers or assign scores only when requested. Describe textual issues without inferring authorship.
+
 ## 1. Quick Review Mode (5-Minute Scan)
 
 **Title** (score each 1-10):
 - Clarity: Can a non-specialist understand the topic?
-- Length: Under 12 words? (shorter sticks)
+- Is the title concise for the intended audience?
 - Treatment + outcome named explicitly?
 - Memorability: Would you remember it at a conference?
 
 **Abstract**:
 - States a concrete finding with a magnitude? (not "we find effects")
-- Under 150 words?
+- Is the abstract concise and within the applicable limit?
 - Follows the 4-part formula: motivation, method, result, implication?
 - Opens with a fact or puzzle, not "This paper..."?
 
 **Introduction**:
 - Main result stated within the first 3 paragraphs?
 - Literature woven into the argument (not a laundry list)?
-- Length between 3-5 pages?
+- Does the introduction fit the venue and explain the contribution efficiently?
 - Ends with a roadmap paragraph?
 
 **Conclusion**:

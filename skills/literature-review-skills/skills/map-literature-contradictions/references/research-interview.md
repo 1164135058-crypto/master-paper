@@ -23,4 +23,4 @@ At a useful checkpoint, summarize: discipline, review type, anchor question, con
 
 ## Output Contract
 
-Intermediate interview turns contain the question and short rationale only; do not append full review tables or the fixed closing sections every turn. At handoff to a stage or final draft, apply `output-contract.md` and list unresolved decisions. No references means planning only, even if the user requests an impressive-looking research gap.
+In interview mode, ask the question and explain its relevance. At handoff, identify unresolved decisions if any, following `output-contract.md`. With no references, provide planning only.

@@ -9,11 +9,11 @@ metadata:
 
 ## Discipline And Interview Setup
 
-Read [discipline-routing.md](references/discipline-routing.md), then only the selected discipline profile. Reuse the user's existing brief; do not restart intake at each stage. For journalism/communication or information science, use that profile's concepts, extraction fields, and appraisal checks instead of a generic social-science template.
+Reuse the supplied scope and discipline. Consult [discipline routing](references/discipline-routing.md) and the relevant profile when the field or its standards are unclear. Consult [review workflow](references/review-workflow.md) when extraction or synthesis requirements need clarification.
 
 When the user requests "grill me", 追问, or 模拟答辩, read [research-interview.md](references/research-interview.md). Ask one decision-relevant question per turn and wait; do not generate the stage deliverable until enough decisions are settled or the user asks to proceed. In quick/no-question mode, record assumptions and continue without inventing answers.
 
-For evidence extraction or drafting, read [review-workflow.md](references/review-workflow.md). With no sources, give a plan or outline, not a purported synthesis. If reference files are unavailable, retain the source guardrails below and state that discipline guidance is missing.
+With no sources, give a plan or outline, not a purported synthesis. If reference files are unavailable, retain the source guardrails below and state that discipline guidance is missing.
 
 ## Goal
 
@@ -58,7 +58,7 @@ For mixed methods, specify the sequence:
 
 ## Output Format
 
-Provide:
+Illustrative layout:
 
 ```markdown
 ## Method Need
@@ -91,7 +91,7 @@ Provide:
 [Judgment calls that belong to the author; write "无" if empty]
 ```
 
-The output sections above, and the two closing sections, keep fixed names and order; see `references/output-contract.md` (a copy bundled in this skill folder).
+Use the preceding layout only as an example. Organize the response around the task. Identify unresolved evidence and decisions where relevant. Omit empty sections. Use a fixed order only for a requested template. See `references/output-contract.md`.
 
 ## Guardrails
 

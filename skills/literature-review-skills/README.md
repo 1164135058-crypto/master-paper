@@ -16,7 +16,7 @@ A practical five-skill workflow for planning, structuring, and sharpening litera
 | Step | Skill | Use it to |
 |---|---|---|
 | 1 | `refine-literature-question` | Turn a broad topic into a focused review question that guides search and screening. |
-| 2 | `decompose-review-modules` | Break the question into 3-5 review modules with clear boundaries. |
+| 2 | `decompose-review-modules` | Break the question into review modules with clear boundaries. |
 | 3 | `compare-research-methods` | Compare method routes and explain what each method can and cannot answer. |
 | 4 | `map-literature-contradictions` | Turn conflicting findings into structured synthesis instead of vague disagreement. |
 | 5 | `locate-review-research-gap` | Convert the synthesis into a concrete, defensible research gap or future direction. |
@@ -122,7 +122,7 @@ Recommended sequence:
 
 These skills are a thinking workflow, not a ghostwriter. Use them to clarify questions, organize evidence, test logic, and improve research design. Do not use them to fabricate sources, outsource academic judgment, or submit generated prose without checking it against real literature and your own argument.
 
-Since v0.2.0 the skills follow [`references/source-integrity.md`](references/source-integrity.md): only sources you provided or that have been verified are used, each is tagged (用户提供 / 已核验 / 未核验), and anything not found is written as "未查到" rather than filled in. Final deliverables end with a to-verify list and an author-question section, and generated paragraphs are labelled as drafts for you to rewrite and check ([output contract](references/output-contract.md)). These are process rules for the agent, not a guarantee; check every citation yourself.
+Since v0.2.0 the skills follow [`references/source-integrity.md`](references/source-integrity.md): only sources you provided or that have been verified are used, each is tagged (用户提供 / 已核验 / 未核验), and anything not found is written as "未查到" rather than filled in. Final deliverables identify any unresolved evidence and decisions, and generated paragraphs are labelled as drafts for you to rewrite and check ([output contract](references/output-contract.md)). These are process rules for the agent, not a guarantee; check every citation yourself.
 
 ## Limitations And Unverified Items
 

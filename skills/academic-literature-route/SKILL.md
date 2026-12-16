@@ -9,20 +9,9 @@ description: 用于围绕一个选题、申报题名、综述或论文草稿收�
 
 ## 工作流程
 
-1. 将选题拆成四组关键词：
-   - 研究对象：文本、人物、机构、语料、时代、地域。
-   - 学科领域：宗教学、语言学、数字人文、图书情报、历史学、文献学等。
-   - 问题框架：本土化、传播、制度变化、知识生产、接受史、比较研究等。
-   - 方法词：目录学、语料库、数据库、文本挖掘、知识图谱、引文分析等。
+1. 按研究问题选取检索概念、同义词、研究对象和必要的制度或方法术语。
 
-2. 分层生成检索式：
-   - 题名精确检索，加上 `论文` 等限定词。
-   - 研究对象 + 问题框架。
-   - 研究对象 + 学科领域。
-   - 研究对象 + 方法词。
-   - 同义词、历史术语、异名。
-   - 英文对应词。
-   - 面向重点数据库、期刊平台、出版社或机构仓储的 `site:` 检索式。
+2. 选择能覆盖问题的语种、数据库和检索式，记录实际查询及重要遗漏。
 
 3. 在条件允许时，使用机器检索和线索扩展：
    - OpenAlex：开放学术元数据。
@@ -34,16 +23,8 @@ description: 用于围绕一个选题、申报题名、综述或论文草稿收�
    - Grok/X：X/Twitter 上的新论文、预印本、作者发布、会议讨论、数据集、工具发布和同行评论线索。
    - 注意：LLM、网页和社交媒体结果都只是线索，不是文献事实。只有在题名、作者、年份、刊物、DOI/URL、全文可得性等字段通过稳定学术来源核验后，才能进入可引用候选列表。
 
-4. 设置人工补查路线：
-   - 中文：CNKI、万方、维普、国家哲学社会科学文献中心、CSSCI 目录、北大核心目录、台湾学术平台等。
-   - 海外索引：Web of Science Core Collection、A&HCI、SSCI、Scopus、MLA International Bibliography、LLBA、DOAJ、JSTOR、Project MUSE。
-   - 出版社平台：Springer Nature、Taylor & Francis、SAGE、Wiley、Oxford Academic、Cambridge Core、Brill、De Gruyter、ACL Anthology。
-   - 浏览器辅助流程：CNKI 检索、详情页、期刊信息和引文导出；Google Scholar 发现、被引追踪和 BibTeX / Zotero 导出。
-
-5. 做重点期刊复核：
-   - 佛教与宗教学：世界宗教研究、宗教学研究、Journal of the International Association of Buddhist Studies、Buddhist Studies Review、Journal of Chinese Religions、History of Religions、Numen、Religions。
-   - 语言学：中国语文、当代语言学、语言科学、Language、Linguistic Inquiry、Journal of Linguistics、Lingua、Diachronica、Journal of Chinese Linguistics。
-   - 数字人文与图书情报：数字人文、情报学报、图书情报工作、Digital Scholarship in the Humanities、Digital Humanities Quarterly、Journal of Cultural Analytics、JASIST、Journal of Documentation。
+4. 仅在数据库覆盖不足或需核验原文时安排针对性补查。
+5. 按学科和选题选取相关专业期刊复核，说明覆盖盲区对结论的影响。
 
 6. 给每条结果分级：
    - A：已经核验，和选题直接相关，可以作为引用候选。
@@ -132,7 +113,7 @@ description: 用于围绕一个选题、申报题名、综述或论文草稿收�
 
 ## 输出结构
 
-对较完整的任务，输出这些部分：
+报告实际检索范围、可引用文献和仍待核验的内容。以下项目按任务选用，只报告真实使用过的渠道和记录，无适用内容时省略。
 
 1. 检索词：中文、英文和站点定向检索式。
 2. 来源覆盖：机器来源、中文人工来源、海外人工来源。

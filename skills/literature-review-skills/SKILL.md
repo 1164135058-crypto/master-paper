@@ -13,7 +13,7 @@ Use it when a user wants help with a literature review but has not yet chosen a 
 
 ## Start Here
 
-Read [discipline routing](references/discipline-routing.md), then only the matching discipline profile. Read [review workflow](references/review-workflow.md) for search, extraction, and drafting. Read [research interview](references/research-interview.md) when the user requests grill me, pressure-testing, or has unresolved scope decisions.
+Reuse the supplied scope and discipline. Consult [discipline routing](references/discipline-routing.md) and the relevant profile when the field or its standards are unclear. Consult [review workflow](references/review-workflow.md) when extraction or synthesis requirements need clarification. For an interactive interview, see [research interview](references/research-interview.md).
 
 Use the user's language. Reuse information already supplied. Establish review type, question, discipline, scope, and available evidence. A scoped conceptual or historical question is valid; do not force causal hypotheses onto every review.
 
@@ -38,7 +38,7 @@ If an installer omitted these files, report which are missing and request the co
 1. `refine-literature-question`
    - Use when the user has a broad topic and needs a sharp one-sentence review question.
 2. `decompose-review-modules`
-   - Use when the user already has a core question and needs 3-5 review modules.
+   - Use when a core question needs to be organized into review modules.
 3. `compare-research-methods`
    - Use when the user needs to justify method choices or compare method routes.
 4. `map-literature-contradictions`
@@ -50,7 +50,7 @@ If an installer omitted these files, report which are missing and request the co
 
 Before starting, check whether real references (full records, abstracts, or notes) are already available. Ask only if this is unresolved and the user has not requested no questions; otherwise record the evidence limit and proceed with a plan. Follow `references/source-integrity.md`: use only sources the user provided or that are verified, tag each with a status (用户提供 / 已核验 / 未核验), and write "未查到" instead of completing authors, year, journal, or pages. If the user has no references yet, say so in the output and give a method framework without literature claims. If that file is not available, still apply these rules.
 
-Read `references/output-contract.md`. Final deliverables end with `## 待核实清单` and `## 给作者的问题`; draft sections use `## 段落草稿（需作者改写并核对来源）` in the position specified by the stage or review workflow. Intermediate interview turns are exempt. In no-question mode, retain the author-question heading with "无（按要求不追加提问）".
+Use the stage layouts only as an example. Organize the response around the task. Identify unresolved evidence and decisions where relevant. Omit empty sections. Use a fixed order only for a requested template. See `references/output-contract.md`.
 
 ## Recommended Sequence
 

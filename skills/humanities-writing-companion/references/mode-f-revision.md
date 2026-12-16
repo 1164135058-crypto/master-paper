@@ -33,9 +33,9 @@ When the author brings an existing draft (e.g., an AI-polished version) for syst
 **Key principles**:
 
 - Work in manageable chapter batches. If the author requests a full revision, continue through the authorized scope; if practical limits prevent completion, name the exact remainder instead of treating a fixed chapter count as a stopping rule.
-- Revision is not "polish" — it involves argumentative-level judgment and must operate under the four-layer critique guidance.
+- For substantive changes, check the reasoning and supporting evidence.
 - When both versions are unsatisfactory, propose or apply a reasoned rewrite within the authorized scope. Ask only if choosing between incompatible interpretations would change the author's intended claim; do not re-request permission paragraph by paragraph.
-- Every revision is recorded in the revision log, marked "restored original expression" / "kept draft improvement" / "rewritten."
+- Keep a revision log for collaboration or requested traceability. Otherwise summarize substantive changes.
 - In chat-only environments (no file system), deliver diffs inline and say explicitly that snapshots/logs are skipped — never skip them silently.
 
 #### Mode F.coach sub-mode: revision-coach (don't give the answer)

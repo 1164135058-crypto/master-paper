@@ -23,7 +23,7 @@ description: "为学术论文建立研究定位与大纲、规划并修订相互
 | 请求处理范围 | 默认模式 | 执行内容（其余跳过） |
 |---|---|---|
 | 单句或单段落修改 | 零配置轻量模式 | 仅修订请求区段；检查局部语义、连贯与已引用术语；不生成配置文件 |
-| 核心章节或单章编修 | 限定范围轻量模式（新草稿含蓝图） | 若跨章节起草或委派编辑则使用 `scripts/build_context_envelope.py`；不重跑全篇审查 |
+| 核心章节或单章编修 | 限定范围轻量模式 | 若跨章节起草或委派编辑则使用 `scripts/build_context_envelope.py`；不重跑全篇审查 |
 | 全文或修回投稿文件包 | 受管项目＋四轮审查 | 完整对齐、跨档同步、`scripts/manuscript_check.py` 与交付前检查 |
 
 有界限的文字工作使用 **lightweight mode**；全文整合、随附文件协调或发布认证使用 **managed-project mode**。在受管项目中进行局部工作时沿用既有脉络，切勿将段落编修扩大为全篇审查。依 [lifecycle-and-routing.md](references/lifecycle-and-routing.md) 分流检查项目。
@@ -44,7 +44,7 @@ description: "为学术论文建立研究定位与大纲、规划并修订相互
 
 将工作对应至生命周期（不强求成文顺序等同写作顺序）：(1) 项目权威来源、原型与发表管道；(2) 扩展大纲、Introduction、缺口、问题与贡献；(3) 背景、资料、理论与 Methods；(4) 依核实分析／图表／证据建构 Results；(5) Discussion、替代解释、意涵、限制与未来工作；(6) 依稳定证据图谱归纳 Conclusion；(7) 重建标题、Abstract、highlights 与总结；(8) 调和参考文献、平行 SM、元数据与投稿文件；(9) 通过针对具体交付物的发布检查。
 
-每阶段皆须检验**由上而下**（缺口 → 问题 → 方法 → 预期证据）与**由下而上**（证据 → 结果 → 解读 → 贡献与总结主张）双向对齐，并参阅 [lifecycle-and-routing.md](references/lifecycle-and-routing.md) 的关卡、成熟度与变更影响类别。仅依当前读者功能或相依项目选择性载入指南：
+研究问题、方法或主张变化时，核对受影响的证据链和总结。局部文字修改只核对原意和相邻上下文。需要判断影响范围时参阅 [lifecycle-and-routing.md](references/lifecycle-and-routing.md)。其余材料按需选择。
 
 - [introduction-and-study-context.md](references/introduction-and-study-context.md)：章节功能与配置，不设固定段数（局部语言编辑改用散文检查）。
 - [methods-and-assumptions.md](references/methods-and-assumptions.md)：区分规则／数值出处、应用假设与验证证据；假设性范例仅供推理辅助。
@@ -60,16 +60,12 @@ description: "为学术论文建立研究定位与大纲、规划并修订相互
 
 起草前先订明读者功能、最窄可防守主张、获授权证据与数值价值（以[证据价值分流](references/results-and-explanation.md#pre-writing-evidence-value-triage-and-displayprose-division-of-labor)区分正文与图表／SM 分工）、不臆测机制的展开，以及段落桥接；并依范围执行 [universal-integrity.md](references/universal-integrity.md) 的草稿前逻辑检查。
 
-针对**全新 Introduction、多段落核心章节起草或实质性章节重组**（排除纯语法修正、单段局部修订及明确要求立即产出全文者），先输出**草稿前对齐蓝图（Pre-Draft Alignment Blueprint）**并**暂停等待作者确认**：
-
-1. **首句式延伸大纲：** 以编号主题句呈现从宏观问题、分流文献综述到研究缺口与回应的完整逻辑链。
-2. **段落蓝图表（`WHAT / WHY / HOW`）：** 逐段列出读者功能（`WHAT`）、设立理由（`WHY`）、分析推进（`HOW`）、最窄核心主张、获授权证据、推论界线／不主张事项与衔接关系；Results 章节一并标明对照假设／`SQ/RQ`／总目标之由大到小、由浅至深阶梯与两阶段证据价值分流。
-3. **目标期刊语境与跨领域术语首次引导表：** 锁定目标读者，列出借用的跨学科、AI／LLM 或统计术语之首次出现位置、功能角色与数值方向；删除非必要行话。
+请求规划时交付蓝图，说明各段的主张、依据和衔接，按需使用表格。请求起草或重组且材料充分时直接交稿并说明关键取舍。若作者明确要求分阶段确认，遵照执行。只有未决选择会改变核心主张时才追问。缺少证据处标明待核实，不虚构内容。
 
 若作者要求过载实证草稿改写预览（`Mode R`），产出不改动原档的 `.md` 预览稿，并附图表省略对账单与下游（`Abstract`、`Highlights`、`Discussion`、`Conclusion`）`Class B` 同步清单；数值精简仅适用于 `plan`、`draft` 或获授权的实质 `revise`（`proofread` 与定稿保留已核实数值）。若段落功能、证据或位置未过关，切勿仅润饰语气使其显得流畅。
 
 - **批注／选取范围编修：** 依 [comment-scoped-revision.md](references/comment-scoped-revision.md) 核对选取范围与讨论串，区分阅读与编辑范围、比对授权边界、分开评估疑虑解答与字面改动，切勿将选区扩大为整段或将标题定位的广义指示缩为仅改标题。
-- **实质起草或格式化文件编修：** 起草前先读 [execution-and-acceptance.md](references/execution-and-acceptance.md)，依读者路径与图注／本文／SM 配置执行，优先保留作者主要比较，并维持与项目状态互通的阶段记录（局部精简、章节／全面审查边界扩充）。
+- **实质起草或格式化文件编修**　保留主要比较，按读者需要安排正文、图表和补充材料。验收范围不清时参阅 [execution-and-acceptance.md](references/execution-and-acceptance.md)。
 - **读者连贯与跨领域可读性：** 将句间连贯列为首次交付前与任何实质修订后的高优先关卡；套用 [workflow handoff test](references/prose-and-citation-editing.md#workflow-handoff-test) 与 [discussion-and-limitations.md](references/discussion-and-limitations.md) 的限制／缺陷分类（纯语法局部编辑跳过扩展关卡）。于首次出现处补足最小必要脉络，并在明确要求独立可读性审查、概念密集章节或反复理解卡关时载入 [independent-reader-review.md](references/independent-reader-review.md)（切勿将 AI 读者充当人类验证）。
 
 <a id="apply-universal-integrity-gates"></a>
@@ -90,7 +86,7 @@ description: "为学术论文建立研究定位与大纲、规划并修订相互
 
 依研究设计而非学科标签载入 [study-design-adapters.md](references/study-design-adapters.md) 的适用章节（量化／问卷、实验／准实验、质性、混合方法、计算／模拟、AI/LLM、证据整合／统合分析、理论／方法／资料论文）；混合设计应组合套用，并将检查视为待证据回答的问题。
 
-套用任何领域技能、审稿规准、指导教授清单、报告标准或期刊指南前，先读 [overlay-contract.md](references/overlay-contract.md) 并将规则归类为研究设计要求、领域惯例、审稿者偏好／语调、发表要求或项目特定事实。切勿将叠加规则升格为通用规则；若与证据、作者指示或伦理冲突，应保留证据并回报冲突。已确认的项目／实验室叠加规则仅可与上述通用关卡并用（将文件名、偏好与分级方案隔离于叠加层内），声称已套用前须先确认实际存在，且不得自行捏造未提供的团队规则。
+区分研究设计要求、领域惯例、审稿偏好、期刊要求和项目事实。适用性存疑时查 [overlay-contract.md](references/overlay-contract.md)。核实规范来源，不得将偏好升格为通则。若与证据、作者指示或伦理冲突，保留证据并报告冲突。
 
 <a id="handle-reviewer-responses"></a>
 ## 处理审稿意见回复
@@ -139,11 +135,11 @@ description: "为学术论文建立研究定位与大纲、规划并修订相互
 全篇或投稿文件包审查（或实质章节及其受影响相依项目）须完成四轮独立审查：(1) **论点与结构**、(2) **证据与处理范围**、(3) **学术写作**（勿仅凭风格推断 AI 生成）与 (4) **交付诚信**（含口语朗读测试）；后续若修订重大问题，须重跑受影响之上游与下游检查。
 
 <a id="end-every-check-with-a-functional-completeness-retrospective"></a>
-## 每次检查皆以功能完整性回顾作结
+## 按交付范围回顾
 
-回报完成前须于约定范围内逐项检视：(1) 生命周期阶段与产出物全数涵盖；(2) 锁定语义与权威来源受尊重；(3) 问题、方法、结果、解读、限制与总结维持对齐；(4) 适用配接器与叠加层已执行且未泛化；(5) 上下游与随附文件影响扫描完成；(6) 列出未知事项、不可得来源、豁免与阻碍；(7) 说明确定性／结构／视觉检查及限制；(8) 受检者为具体交付物本身；(9) 编辑后精确候选通过适用设定档或已记保留理由；(10) 实质多产出物或投稿前工作皆已通过 [execution-and-acceptance.md](references/execution-and-acceptance.md) 的**十项防漏核查清单**。明确标示 **已检查**、**不适用**、**超出所要求的处理范围** 或 **来源无法取得/未核实**；负空间测试、严重度与就绪标准见 [reviewer-red-team-and-release.md](references/reviewer-red-team-and-release.md)。
+常规交付说明结果、实质变化及未核实事项。投稿或多文件联动时，记录影响范围、上下游一致性、阻碍和验收结果，依 [execution-and-acceptance.md](references/execution-and-acceptance.md) 核对适用风险。仅部分核验时不得称已定稿。
 
 <a id="work-with-formatted-files-and-report-the-outcome"></a>
 ## 处理格式化文件并回报成果
 
-含数据表或图表之交付须遵循 [figures-tables-and-supplements.md](references/figures-tables-and-supplements.md)、运行 `scripts/audit_companion_limits.py` 并将渲染检查纳入 [execution-and-acceptance.md](references/execution-and-acceptance.md)（文件操作与逐页视觉验证使用专属文件／表格／简报／PDF 技能；纯局部文字编辑不触发整套逐表审查）。报告开头先陈述就绪状态与阻碍，并列明变更与保留内容、Class A–D 对语义／证据／数值／引文／元数据之影响、已核查与未核实项目、未解豁免及回顾结果——证据仅支持部分审查时绝不称已定稿。
+图表或数据发生变化时，核对单位、分母、来源、正文一致性及显示效果。需要时查 [figures-tables-and-supplements.md](references/figures-tables-and-supplements.md)。有配套数据且适用时运行 `scripts/audit_companion_limits.py`。明确说明未完成的视觉或数据验证。
